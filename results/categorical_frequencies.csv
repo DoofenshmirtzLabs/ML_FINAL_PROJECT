@@ -1,0 +1,50 @@
+feature,category,count
+Gender,Male,32739
+Gender,Female,26859
+Job Role,Technology,15507
+Job Role,Healthcare,13642
+Job Role,Education,12490
+Job Role,Media,9574
+Job Role,Finance,8385
+Work-Life Balance,Good,22528
+Work-Life Balance,Fair,18046
+Work-Life Balance,Excellent,10719
+Work-Life Balance,Poor,8305
+Job Satisfaction,High,29779
+Job Satisfaction,Very High,12111
+Job Satisfaction,Medium,11817
+Job Satisfaction,Low,5891
+Performance Rating,Average,35810
+Performance Rating,High,11888
+Performance Rating,Below Average,8950
+Performance Rating,Low,2950
+Overtime,No,40148
+Overtime,Yes,19450
+Education Level,Bachelor’s Degree,17826
+Education Level,Associate Degree,14915
+Education Level,Master’s Degree,12020
+Education Level,High School,11748
+Education Level,PhD,3089
+Marital Status,Married,29908
+Marital Status,Single,20835
+Marital Status,Divorced,8855
+Job Level,Entry,23867
+Job Level,Mid,23753
+Job Level,Senior,11978
+Company Size,Medium,29745
+Company Size,Small,17935
+Company Size,Large,11918
+Remote Work,No,48239
+Remote Work,Yes,11359
+Leadership Opportunities,No,56680
+Leadership Opportunities,Yes,2918
+Innovation Opportunities,No,49895
+Innovation Opportunities,Yes,9703
+Company Reputation,Good,29766
+Company Reputation,Poor,12034
+Company Reputation,Fair,11817
+Company Reputation,Excellent,5981
+Employee Recognition,Low,23758
+Employee Recognition,Medium,18033
+Employee Recognition,High,14844
+Employee Recognition,Very High,2963

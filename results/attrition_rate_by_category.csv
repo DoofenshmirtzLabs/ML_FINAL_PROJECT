@@ -1,0 +1,50 @@
+feature,category,count,left_pct
+Gender,Female,26859,53.16
+Gender,Male,32739,42.94
+Job Role,Education,12490,48.72
+Job Role,Finance,8385,46.8
+Job Role,Healthcare,13642,47.31
+Job Role,Media,9574,47.44
+Job Role,Technology,15507,47.29
+Work-Life Balance,Excellent,10719,35.81
+Work-Life Balance,Fair,18046,57.46
+Work-Life Balance,Good,22528,40.56
+Work-Life Balance,Poor,8305,60.11
+Job Satisfaction,High,29779,45.3
+Job Satisfaction,Low,5891,52.42
+Job Satisfaction,Medium,11817,45.32
+Job Satisfaction,Very High,12111,52.89
+Performance Rating,Average,35810,46.15
+Performance Rating,Below Average,8950,51.81
+Performance Rating,High,11888,46.07
+Performance Rating,Low,2950,57.53
+Overtime,No,40148,45.61
+Overtime,Yes,19450,51.54
+Education Level,Associate Degree,14915,48.47
+Education Level,Bachelor’s Degree,17826,49.32
+Education Level,High School,11748,48.25
+Education Level,Master’s Degree,12020,48.93
+Education Level,PhD,3089,24.86
+Marital Status,Divorced,8855,40.7
+Marital Status,Married,29908,36.15
+Marital Status,Single,20835,66.83
+Job Level,Entry,23867,63.19
+Job Level,Mid,23753,45.56
+Job Level,Senior,11978,20.31
+Company Size,Large,11918,46.47
+Company Size,Medium,29745,46.58
+Company Size,Small,17935,49.87
+Remote Work,No,48239,52.89
+Remote Work,Yes,11359,24.86
+Leadership Opportunities,No,56680,47.66
+Leadership Opportunities,Yes,2918,45.31
+Innovation Opportunities,No,49895,48.02
+Innovation Opportunities,Yes,9703,45.11
+Company Reputation,Excellent,5981,43.92
+Company Reputation,Fair,11817,51.94
+Company Reputation,Good,29766,42.91
+Company Reputation,Poor,12034,56.5
+Employee Recognition,High,14844,47.18
+Employee Recognition,Low,23758,47.83
+Employee Recognition,Medium,18033,47.71
+Employee Recognition,Very High,2963,46.14

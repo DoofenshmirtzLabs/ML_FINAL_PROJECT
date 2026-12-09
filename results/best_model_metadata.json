@@ -1,0 +1,104 @@
+{
+  "best_model": "Gradient Boosting",
+  "best_parameters": {
+    "clf__subsample": 0.8,
+    "clf__n_estimators": 200,
+    "clf__max_depth": 3,
+    "clf__learning_rate": 0.1
+  },
+  "selection_rule": "highest validation ROC-AUC; ties broken by validation recall (Left class)",
+  "validation_metrics": {
+    "accuracy": 0.7558724832214765,
+    "precision": 0.7447639332623358,
+    "recall": 0.7402964008468595,
+    "f1": 0.7425234471774907,
+    "roc_auc": 0.8506536623876689,
+    "pr_auc": 0.8414452599955438,
+    "confusion_matrix": [
+      [
+        4814,
+        1438
+      ],
+      [
+        1472,
+        4196
+      ]
+    ]
+  },
+  "training_rows_used": 47678,
+  "test_has_labels": true,
+  "test_metrics": {
+    "accuracy": 0.7602013422818792,
+    "precision": 0.7459820793628218,
+    "recall": 0.7458759954493743,
+    "f1": 0.7459290336343597,
+    "roc_auc": 0.8524524643824469,
+    "pr_auc": 0.841777146819632,
+    "confusion_matrix": [
+      [
+        6082,
+        1786
+      ],
+      [
+        1787,
+        5245
+      ]
+    ]
+  },
+  "input_feature_order": [
+    "Age",
+    "Gender",
+    "Years at Company",
+    "Job Role",
+    "Monthly Income",
+    "Work-Life Balance",
+    "Job Satisfaction",
+    "Performance Rating",
+    "Number of Promotions",
+    "Overtime",
+    "Distance from Home",
+    "Education Level",
+    "Marital Status",
+    "Number of Dependents",
+    "Job Level",
+    "Company Size",
+    "Company Tenure",
+    "Remote Work",
+    "Leadership Opportunities",
+    "Innovation Opportunities",
+    "Company Reputation",
+    "Employee Recognition"
+  ],
+  "numerical_features": [
+    "Age",
+    "Years at Company",
+    "Monthly Income",
+    "Number of Promotions",
+    "Distance from Home",
+    "Number of Dependents",
+    "Company Tenure"
+  ],
+  "categorical_features": [
+    "Gender",
+    "Job Role",
+    "Work-Life Balance",
+    "Job Satisfaction",
+    "Performance Rating",
+    "Overtime",
+    "Education Level",
+    "Marital Status",
+    "Job Level",
+    "Company Size",
+    "Remote Work",
+    "Leadership Opportunities",
+    "Innovation Opportunities",
+    "Company Reputation",
+    "Employee Recognition"
+  ],
+  "id_column_excluded_from_features": "Employee ID",
+  "target_encoding": {
+    "Stayed": 0,
+    "Left": 1
+  },
+  "random_seed": 42
+}

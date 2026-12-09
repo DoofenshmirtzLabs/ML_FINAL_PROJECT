@@ -1,0 +1,57 @@
+feature,importance,method
+Marital Status_Single,0.19721494926262365,impurity-based importance
+Job Level_Senior,0.135728077876594,impurity-based importance
+Job Level_Entry,0.12100789930142314,impurity-based importance
+Remote Work_No,0.08932010004320937,impurity-based importance
+Work-Life Balance_Fair,0.04431910680284864,impurity-based importance
+Number of Promotions,0.04410034299204074,impurity-based importance
+Remote Work_Yes,0.04391809907419203,impurity-based importance
+Distance from Home,0.034250779762451514,impurity-based importance
+Work-Life Balance_Poor,0.03358631376880071,impurity-based importance
+Number of Dependents,0.03353928790733412,impurity-based importance
+Education Level_PhD,0.031949386346250906,impurity-based importance
+Years at Company,0.020229538056388063,impurity-based importance
+Gender_Male,0.018713105216581927,impurity-based importance
+Company Reputation_Good,0.016158925723624092,impurity-based importance
+Work-Life Balance_Excellent,0.01589872159275727,impurity-based importance
+Work-Life Balance_Good,0.015139521404264921,impurity-based importance
+Company Reputation_Poor,0.014811128053002783,impurity-based importance
+Marital Status_Married,0.012823434773542114,impurity-based importance
+Gender_Female,0.01218299713562078,impurity-based importance
+Job Satisfaction_Very High,0.00792771620855605,impurity-based importance
+Age,0.007032625891952646,impurity-based importance
+Monthly Income,0.006045591482794056,impurity-based importance
+Performance Rating_Low,0.005192926000529941,impurity-based importance
+Overtime_No,0.0050067861832865015,impurity-based importance
+Overtime_Yes,0.004362690658486162,impurity-based importance
+Job Satisfaction_Low,0.004234448931825588,impurity-based importance
+Company Reputation_Excellent,0.004164496330974651,impurity-based importance
+Performance Rating_Below Average,0.0035297158726536972,impurity-based importance
+Company Tenure,0.0029299791235235374,impurity-based importance
+Job Level_Mid,0.0023872259580452236,impurity-based importance
+Company Size_Small,0.002368021542642044,impurity-based importance
+Company Reputation_Fair,0.002141841301929533,impurity-based importance
+Job Satisfaction_High,0.002131485524216788,impurity-based importance
+Performance Rating_Average,0.0008619321592173672,impurity-based importance
+Leadership Opportunities_No,0.0005907592660352349,impurity-based importance
+Job Satisfaction_Medium,0.0005491871788971041,impurity-based importance
+Employee Recognition_Very High,0.0005383299403972513,impurity-based importance
+Innovation Opportunities_No,0.0005277044964949124,impurity-based importance
+Education Level_Bachelor’s Degree,0.00041814317337234664,impurity-based importance
+Innovation Opportunities_Yes,0.0004155790836086284,impurity-based importance
+Performance Rating_High,0.00039761043010964767,impurity-based importance
+Employee Recognition_Medium,0.0003463743376712771,impurity-based importance
+Education Level_Master’s Degree,0.00021881860105911154,impurity-based importance
+Employee Recognition_Low,0.0001756224156824379,impurity-based importance
+Job Role_Finance,0.00013906042238046723,impurity-based importance
+Company Size_Large,0.00011630456323103354,impurity-based importance
+Marital Status_Divorced,0.00010052674181830727,impurity-based importance
+Company Size_Medium,8.45442524862431e-05,impurity-based importance
+Job Role_Healthcare,7.722929255734687e-05,impurity-based importance
+Education Level_Associate Degree,4.516210897207058e-05,impurity-based importance
+Employee Recognition_High,2.7905532244320853e-05,impurity-based importance
+Leadership Opportunities_Yes,2.1939898797629948e-05,impurity-based importance
+Job Role_Technology,0.0,impurity-based importance
+Job Role_Education,0.0,impurity-based importance
+Job Role_Media,0.0,impurity-based importance
+Education Level_High School,0.0,impurity-based importance
